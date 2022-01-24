@@ -1,9 +1,9 @@
-![](C:\Users\Omar\Documents\Errores Sisitema Monoitore de TKTS\Error con el env db comentada.PNG)
+
 
 Este error no permite la conexión a la DB,
 se verifica el archivo .env 
 se confirma que  parte del código requerido para la DB esta comentado 
 
-![Causa del Error en la conexión en env ](C:\Users\Omar\Documents\Errores Sisitema Monoitore de TKTS\error conexion en env.PNG)
+![](file:///C:/Users/Omar/Documents/Errores%20Sisitema%20Monoitore%20de%20TKTS/Error%20con%20el%20env%20db%20comentada.PNG)
 
   
