@@ -3,5 +3,8 @@
 * PGAdmin 4
 * Almacenamiento - 150GB
 * Ram - 8GB
+* Laravel 5.8.38
+* Sistema Operativo - Linux.
+
 
  
